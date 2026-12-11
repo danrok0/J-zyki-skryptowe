@@ -1,0 +1,9 @@
+# materials for dark_wizard_tower.obj, texture next to this file
+newmtl body
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+illum 2
+map_Kd dark_wizard_tower.png
